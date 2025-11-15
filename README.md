@@ -24,6 +24,7 @@ npm run hello-app
 * Fill in login credentials 'user1':'password123' and click on 'Login'
 * Click on the 'Call /hello button' again
 * be amazed
+* and the some!
 
 ## Security
 
