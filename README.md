@@ -23,6 +23,7 @@ npm run hello-app
 * Click on the 'Call /hello' to see what happens unauthenticated
 * Fill in login credentials 'user1':'password123' and click on 'Login'
 * Click on the 'Call /hello button' again
+* be amazed
 
 ## Security
 
